@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Choose intentionally. Act accordingly. Trust yourself again.">
+  <title>Self-Trust | Personal Command Centre</title>
+  <link rel="stylesheet" href="theme.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail" aria-label="Sidebar">
+      <a class="brand" href="#today"><span class="brand-mark" aria-hidden="true"><i></i></span><span><strong>Self-Trust</strong><small>Personal Command Centre</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#today" data-nav="today"><span aria-hidden="true">◈</span> Today</a>
+        <a href="#plan" data-nav="plan"><span aria-hidden="true">▦</span> Plan</a>
+        <a href="#journey" data-nav="journey"><span aria-hidden="true">◷</span> Journey</a>
+        <a href="#completed" data-nav="completed"><span aria-hidden="true">✓</span> Completed</a>
+        <a href="#settings" data-nav="settings"><span aria-hidden="true">⚙︎</span> Settings</a>
+      </nav>
+      <div class="rail-end"><span class="eyebrow">THE DAILY PRACTICE</span><p>Trust yourself to do what matters, not everything.</p><div class="rail-line"></div><span class="local-label"><i></i><span id="rail-status">Checking local storage</span></span></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div id="storage-warning" class="warning" role="alert" hidden></div>
+      <div id="view"></div>
+      <p class="mobile-practice">Trust yourself to do what matters, not everything.</p>
+      <footer><span>Self-Trust · Version 1.0</span><span>Hong Kong time · Asia/Hong_Kong</span></footer>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
